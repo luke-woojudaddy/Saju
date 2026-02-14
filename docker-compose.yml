@@ -1,0 +1,9 @@
+services:
+  destiny-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: destiny-frontend
+    ports:
+      - "3020:3000"
+    restart: unless-stopped
